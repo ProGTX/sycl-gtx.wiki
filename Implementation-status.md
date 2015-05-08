@@ -25,3 +25,23 @@ The following chapters will use the tags !TODO, DONE and DIFF to illustrate thos
 **DONE**: cl::sycl::device::get_info()
 
 **DONE**: CL_SYCL_LANGUAGE_VERSION
+
+## 2.3 SYCL Execution Model
+
+**DONE**: Executing kernels on OpenCL device.
+
+**!TODO**: Executing kernels on host CPU - not via CPU OpenCL device (host fall-back).
+* May be difficult to implement.
+
+**!TODO**: Command groups
+* **DONE**: Data transfer
+* **!TODO**: Synchronization
+* **DONE**: Submitted kernels
+
+**!TODO**: Index space
+* **DONE**: Work-items
+ * Global ID
+
+* **!TODO**: Work-groups
+ * **!TODO**: Work-group ID
+ * **!TODO**: Local ID
