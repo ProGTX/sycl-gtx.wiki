@@ -9,3 +9,13 @@ Probably the most important thing to note is that sycl-gtx tries to implement th
 But the most important goal remains: **SYCL enables OpenCL kernels to be written inside C++ source files**.
 
 The following chapters will use the tags !TODO, DONE and DIFF to illustrate those features that are not or only partially implemented, those that are fully implemented, and those that consciously differ from the specification, respectively. The !TODO tag uses an exclamation mark for better visibility.
+
+# 2. SYCL Architecture
+
+## 2.1 Overview
+
+**!TODO**: "a software developer can produce a program that mixes standard OpenCL C kernels and OpenCL API code with SYCL code and expect fully compatible interoperation"
+* Some of it probably works, not really tested.
+
+**DIFF**: "some C++ language features are not permitted inside kernels, due to the limitations imposed by the capabilities of the underlying OpenCL standard"
+* Since it's using a standard compiler, anything that compiles is allowed. However, not all code will actually be included in the kernel [TODO: Additional explanation].
