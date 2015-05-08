@@ -19,3 +19,9 @@ The following chapters will use the tags !TODO, DONE and DIFF to illustrate thos
 
 **DIFF**: "some C++ language features are not permitted inside kernels, due to the limitations imposed by the capabilities of the underlying OpenCL standard"
 * Since it's using a standard compiler, anything that compiles is allowed. However, not all code will actually be included in the kernel [TODO: Additional explanation].
+
+## 2.2.1 Platform Mixed Version Support
+
+**DONE**: cl::sycl::device::get_info()
+
+**DONE**: CL_SYCL_LANGUAGE_VERSION
